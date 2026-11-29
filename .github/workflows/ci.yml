@@ -36,7 +36,7 @@ jobs:
           components: rustfmt
           build-warnings: ""
       - name: Install development tools
-        uses: taiki-e/install-action@c3ec0de9ae7f1019cea21aa96aa0a895b9552063 # v2.87.9
+        uses: taiki-e/install-action@893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e # v2.90.10
         with:
           tool: just cargo-audit cargo-machete dprint
       - name: Verify workspace
@@ -57,7 +57,7 @@ jobs:
           toolchain: stable
           build-warnings: ""
       - name: Install task runner
-        uses: taiki-e/install-action@c3ec0de9ae7f1019cea21aa96aa0a895b9552063 # v2.87.9
+        uses: taiki-e/install-action@893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e # v2.90.10
         with:
           tool: just
       - name: Check each workspace member
